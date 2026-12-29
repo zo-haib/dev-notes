@@ -1,0 +1,1 @@
+console.log("DevNotes application initialized!");
