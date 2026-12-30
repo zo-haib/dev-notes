@@ -6,6 +6,7 @@ const content = document.getElementById("noteContent").value;
 
 if (title.trim() === "" || content.trim() === "") {
     const note = document.createElement("div");
+    note.classList.add("note-card");
 
 const noteHeading = document.createElement("h3");
 noteHeading.textContent = title;
