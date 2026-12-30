@@ -45,3 +45,20 @@ button {
     border: none;
     cursor: pointer;
 }
+.note-card {
+    background: #f9fafb;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.note-card h3 {
+    margin-bottom: 8px;
+    color: #2563eb;
+}
+
+.note-card p {
+    color: #444;
+    line-height: 1.5;
+}
