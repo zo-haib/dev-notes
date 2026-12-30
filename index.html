@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DevNotes - A simple application to capture and organize your thoughts.">
+    <title>DevNotes | Your Personal Notes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-content">
+            <h1>DevNotes</h1>
+            <p>Capture your thoughts. Stay organized.</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="note-form">
+            <h2 id="formHeading">Create a Note</h2>
+
+            <form id="noteForm">
+                <label for="noteTitle">Note Title</label>
+                <input
+                    type="text"
+                    id="noteTitle"
+                    placeholder="Enter note title..."
+                    maxlength="100"
+                    required
+                >
+
+                <label for="noteContent">Note Content</label>
+                <textarea
+                    id="noteContent"
+                    placeholder="Write something..."
+                    maxlength="5000"
+                    required
+                ></textarea>
+
+                <div class="form-actions">
+                    <button type="submit" id="addNote">
+                        Add Note
+                    </button>
+
+                    <button type="button" id="cancelEdit" hidden>
+                        Cancel Edit
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <section class="notes-section">
+            <div class="notes-header">
+                <div>
+                    <h2>My Notes</h2>
+                    <p id="notesCount">0 notes</p>
+                </div>
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search notes..."
+                    aria-label="Search notes"
+                >
+            </div>
+
+            <div id="notesContainer" class="notes-container"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Built with HTML, CSS and JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
